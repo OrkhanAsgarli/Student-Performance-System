@@ -1,8 +1,18 @@
 # 📊 Student Performance System
-
+### AZ
 Bu proqram tələbələrin performans analizini aparmaq məqsədi ilə **Orxan Əsgərli** tərəfindən **Bakı Biznes Universiteti**-nin *Müasir Programlaşdırma Dilləri* fənni üçün (Fərdi, qeyri-rəsmi) layihə işi olaraq hazırlanmışdır.  
 
 ---
+### TR
+Bu program, **Orkhan Askerli** tarafından **Bakü İşletme Üniversitesi**'nin **Modern Programlama Dilleri** dersi için öğrenci performans analizi yapmak amacıyla (bireysel, gayri resmi) bir proje çalışması olarak geliştirilmiştir.
+
+---
+### EN
+This program was developed by **Orkhan Askerli** as a (Individual, informal) project work for the **Modern Programming Languages* subject of **Baku Business University** in order to conduct student performance analysis.
+
+---
+### RU
+Данная программа была разработана **Орханом Аскерли** в качестве (индивидуального, неформального) проектного задания по предмету **Современные языки программирования* в **Бакинском бизнес-университете** с целью проведения анализа успеваемости студентов.
 
 ## 🌐 Programı Qurmaq / Installation / Kurulum / Установка
 
