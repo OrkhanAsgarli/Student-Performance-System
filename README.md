@@ -29,6 +29,8 @@ or you can download and install the Setup File from the section in the repo wher
 ---
 
 <img width="490" height="80" alt="TAS Screenshot" src="https://github.com/user-attachments/assets/f52133b3-ca80-4e05-8316-c57c6c077948" />
+
+---
 ## 🏫 Bakı Biznes Universiteti / Baku Business University / Bakü İşletme Üniversitesi / Бакинский бизнес-университет
 
 - AZ / TR / EN / RU: [https://www.bbu.edu.az/](https://www.bbu.edu.az/)
